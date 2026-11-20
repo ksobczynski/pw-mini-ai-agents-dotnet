@@ -20,15 +20,14 @@ public sealed class CaddyTools
     [McpServerTool(Name = "get_configuration"), Description("Odczytuje bieżącą konfigurację Caddy w formacie JSON.")]
     public Task<string> GetConfiguration(CancellationToken cancellationToken)
     {
-        // TODO 1: wywołaj odpowiednią metodę caddy, przekaż cancellationToken.
-        throw new McpException("TODO 1: zaimplementuj get_configuration.");
+        return caddy.GetConfigurationAsync(cancellationToken);
     }
 
     [McpServerTool(Name = "get_active_backend"), Description("Zwraca upstreamy reverse proxy lab-proxy w formacie JSON.")]
     public Task<string> GetActiveBackend(CancellationToken cancellationToken)
     {
-        // TODO 2: odczytaj upstreamy przez gotowego klienta HTTP.
-        throw new McpException("TODO 2: zaimplementuj get_active_backend.");
+        return caddy.GetUpstreamsAsync(cancellationToken);
+        // throw new McpException("TODO 2: zaimplementuj get_active_backend.");
     }
 
     [McpServerTool(Name = "switch_backend"), Description("Przełącza reverse proxy na lokalne api-a lub api-b. Zmienia konfigurację Caddy.")]
@@ -39,6 +38,14 @@ public sealed class CaddyTools
         // TODO 3: zaakceptuj wyłącznie api-a lub api-b; inne wartości -> McpException.
         // Zmapuj nazwę na 127.0.0.1:5101 lub 127.0.0.1:5102.
         // Użyj SetUpstreamsAsync. Nie przyjmuj dowolnego URL od użytkownika.
-        throw new McpException("TODO 3: zaimplementuj switch_backend.");
+        switch (backend)
+        {
+            case "api-a":
+                return caddy.SetUpstreamsAsync("127.0.0.1:5101", cancellationToken);
+            case "api-b":
+                return caddy.SetUpstreamsAsync("127.0.0.1:5102", cancellationToken);
+            default:
+                throw new McpException("Invalid api value");
+        }
     }
 }
