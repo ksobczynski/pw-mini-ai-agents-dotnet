@@ -1,0 +1,52 @@
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/appsettings.Development.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/appsettings.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/Surfaces/hello.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.staticwebassets.runtime.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.staticwebassets.endpoints.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.deps.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.runtimeconfig.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.dll
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/bin/Debug/net10.0/A2UI.HelloWorld.pdb
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.AssemblyInfoInputs.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.AssemblyInfo.cs
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.csproj.CoreCompileInputs.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.MvcApplicationPartsAssemblyInfo.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.sourcelink.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/scopedcss/bundle/A2UI.HelloWorld.styles.css
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/staticwebassets.build.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/staticwebassets.development.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/swae.build.ex.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.dll
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/refint/A2UI.HelloWorld.dll
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.pdb
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/A2UI.HelloWorld.genruntimeconfig.cache
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/ref/A2UI.HelloWorld.dll
+/private/tmp/claude-501/s/533931816400/scratchpad/out/appsettings.Development.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/appsettings.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/Surfaces/hello.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.staticwebassets.runtime.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.staticwebassets.endpoints.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.deps.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.runtimeconfig.json
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.dll
+/private/tmp/claude-501/s/533931816400/scratchpad/out/A2UI.HelloWorld.pdb
+/Users/kosteks/Studia/Semestr 5/Agenci AI/pw-mini-ai-agents-dotnet/A2UI.HelloWorld/obj/Debug/net10.0/compressed/93xfw89amc-{0}-omybpxca5t-omybpxca5t.gz
+/private/tmp/claude-501/s/732406201230/scratchpad/build/appsettings.Development.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/appsettings.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/Surfaces/hello.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.staticwebassets.runtime.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.staticwebassets.endpoints.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.deps.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.runtimeconfig.json
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.dll
+/private/tmp/claude-501/s/732406201230/scratchpad/build/A2UI.HelloWorld.pdb
